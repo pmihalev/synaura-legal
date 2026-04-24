@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Privacy Policy — Synaura</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="site-nav">
+  <span class="brand">Synaura</span>
+  <a href="./">Home</a>
+  <a href="./privacy.html">Privacy Policy</a>
+  <a href="./terms.html">Terms of Use</a>
+</header>
+<header id="title-block-header">
+<h1 class="title">Privacy Policy — Synaura</h1>
+</header>
+<h1 id="synaura-privacy-policy">Synaura — Privacy Policy</h1>
+<p><em>Last updated: April 24, 2026</em></p>
+<p>Synaura is an iOS app edited by <strong>Milex</strong> (“we”, “us”,
+“our”).<br />
+Contact: <strong>hello@synaura.app</strong></p>
+<p>This Privacy Policy explains, in plain language, what data Synaura
+processes, where it stays, and the choices you have. Synaura is designed
+so that, by default, <strong>your personal data stays on your
+iPhone</strong>.</p>
+<hr />
+<h2 id="data-you-enter-in-the-app">1. Data you enter in the app</h2>
+<p>When you use Synaura, you may enter:</p>
+<ul>
+<li><strong>Profile</strong>: name, date of birth, time of birth, place
+of birth, photo.</li>
+<li><strong>Contacts you add</strong>: name, birth date (and optional
+birth time / place) of people you choose to save.</li>
+<li><strong>Journal entries</strong>, captured moments, captions,
+dreams.</li>
+</ul>
+<p><strong>Where this data lives.</strong> All of the above is stored
+<strong>locally on your iPhone</strong> (in the app’s sandboxed storage
+and iCloud-backed app container if iCloud is enabled on your device).
+Synaura does not operate a central server that stores your profile or
+journal.</p>
+<hr />
+<h2 id="apple-health-healthkit-data">2. Apple Health (HealthKit)
+data</h2>
+<p>If you grant permission in <strong>Synaura → Health &amp; biorhythms
+→ Authorize Apple Health</strong>, Synaura reads:</p>
+<ul>
+<li>Sleep analysis</li>
+<li>Steps</li>
+<li>Heart rate (and optionally: resting heart rate, HRV, VO₂ Max,
+mindful minutes, active energy, stand hours)</li>
+</ul>
+<p><strong>What happens with this data.</strong> HealthKit samples are
+read <strong>on-device only</strong>. They are used to compute
+statistical correlations between your body metrics and your biorhythm
+cycles. Synaura <strong>never uploads HealthKit samples or any derived
+raw values to any server</strong>. You can revoke this permission at any
+time in <strong>iOS Settings → Privacy &amp; Security → Health →
+Synaura</strong>.</p>
+<hr />
+<h2 id="optional-cloud-ai-byok-bring-your-own-key">3. Optional Cloud AI
+(BYOK — Bring Your Own Key)</h2>
+<p>By default, Synaura runs its AI coaching features
+<strong>on-device</strong> via Apple Intelligence (iOS 26+, when your
+device supports it). No AI traffic leaves your iPhone in this mode.</p>
+<p>If — and only if — you opt in via <strong>Settings → AI →
+Advanced</strong>, you can paste your own API key from a third-party
+provider (currently supported: <strong>Anthropic Claude</strong>,
+<strong>OpenAI</strong>). When cloud fallback is enabled, the app sends
+curated, coarse-grained context to the provider you chose:</p>
+<ul>
+<li>Your display name, approximate age (in days)</li>
+<li>Summary astrology: sun sign, moon sign, ascendant, dominant element,
+Chinese zodiac</li>
+<li>Biorhythm snapshot for today (physical / emotional / intellectual
+cycle values)</li>
+<li>Personal signature digest: Pearson correlation coefficients only (no
+raw HealthKit samples)</li>
+<li>Journal snippets that you explicitly attach to the turn</li>
+<li>Couple compatibility score (if Couples Mode is active)</li>
+<li>Time zone, locale, conversation preferences (tone, length)</li>
+</ul>
+<p><strong>We do not send</strong>: exact birth location, exact birth
+time, raw HealthKit samples, full natal-chart coordinates, or your API
+key to anyone other than the provider you selected.</p>
+<p>Your API keys are stored in the iOS <strong>Keychain</strong>. Calls
+go directly from your iPhone to the provider endpoint
+(e.g. <code>https://api.anthropic.com/v1/messages</code>,
+<code>https://api.openai.com/v1/chat/completions</code>). Synaura does
+not proxy these calls.</p>
+<p>Your use of a third-party AI provider is governed by that provider’s
+own privacy policy:</p>
+<ul>
+<li>Anthropic: https://www.anthropic.com/legal/privacy</li>
+<li>OpenAI: https://openai.com/privacy</li>
+</ul>
+<p>You can disable cloud fallback at any time in <strong>Settings → AI →
+Allow cloud fallback</strong>.</p>
+<hr />
+<h2 id="radar-peer-to-peer-optional">4. Radar (peer-to-peer,
+optional)</h2>
+<p>Synaura’s Radar feature lets your device discover other Synaura users
+in proximity. When enabled:</p>
+<ul>
+<li>Each device uses a <strong>pseudonymous, rotating
+identifier</strong> — not your name, email, or Apple ID.</li>
+<li>No birth details, journal content, or HealthKit data is
+broadcast.</li>
+<li>Matching is end-to-end with cryptographic handshakes; our
+infrastructure sees only encrypted blobs.</li>
+</ul>
+<p>You can disable Radar at any time in <strong>Settings →
+Radar</strong>.</p>
+<hr />
+<h2 id="in-app-purchases">5. In-App Purchases</h2>
+<p>Purchases (Pro / Pro+ monthly, yearly, lifetime) are processed
+entirely by <strong>Apple</strong>. Synaura does not receive or store
+your credit card, billing address, or any payment credential. Apple
+provides us with transaction receipts that let the app unlock the right
+tier.</p>
+<p>Subscription management (cancel, refund, change plan) happens in
+<strong>iOS Settings → [Your Apple ID] → Subscriptions</strong>.</p>
+<hr />
+<h2 id="analytics-tracking">6. Analytics &amp; Tracking</h2>
+<p>Synaura <strong>does not use third-party analytics</strong>,
+advertising SDKs, tracking pixels, or cross-app/website tracking.<br />
+Our App Privacy Manifest (<code>NSPrivacyTracking = false</code>)
+reflects this.</p>
+<hr />
+<h2 id="children">7. Children</h2>
+<p>Synaura is not directed to children under 13. We do not knowingly
+collect personal information from children under 13. If you believe a
+child has provided data, contact us at hello@synaura.app and we will
+delete it.</p>
+<hr />
+<h2 id="your-rights">8. Your rights</h2>
+<p>Because your personal data stays on your iPhone, you control it
+directly:</p>
+<ul>
+<li><strong>Access / export</strong>: all journal entries, moments and
+profile data can be exported from Settings.</li>
+<li><strong>Delete</strong>: uninstalling the app removes local storage.
+Clearing Couples, Radar and Signature caches is available in
+Settings.</li>
+<li><strong>Revoke HealthKit</strong>: iOS Settings → Privacy &amp;
+Security → Health → Synaura.</li>
+<li><strong>Revoke Cloud AI</strong>: Settings → AI → Allow cloud
+fallback (off).</li>
+</ul>
+<p>If you want us to answer a specific request (EU GDPR Art. 15–22,
+California CCPA, etc.), email <strong>hello@synaura.app</strong> with
+the subject “Privacy request”.</p>
+<hr />
+<h2 id="changes-to-this-policy">9. Changes to this policy</h2>
+<p>We will update the “Last updated” date above and, when changes are
+material, surface a notice inside the app.</p>
+<hr />
+<h2 id="contact">10. Contact</h2>
+<p><strong>Milex — Synaura</strong><br />
+hello@synaura.app</p>
+<footer class="site-foot">
+  <p>Synaura — Milex · <a href="mailto:hello@synaura.app">hello@synaura.app</a></p>
+</footer>
+</body>
+</html>
